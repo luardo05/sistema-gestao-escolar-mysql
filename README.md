@@ -17,7 +17,6 @@ A solução reúne alunos, professores, cursos, disciplinas, turmas, matrículas
 ```text
 sql/             Scripts numerados de criação, dados e consultas
 documentacao/    Modelo, regras de negócio, relatórios e estudos
-imagens/         Evidências de execução no Workbench
 consultas.sql     Exemplos consolidados para exploração
 ```
 
